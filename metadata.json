@@ -1,0 +1,6 @@
+{
+  "name": "CareerPilot AI",
+  "description": "Your Personal AI Career Companion — Discover your potential, build your skills, and shape your future.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
